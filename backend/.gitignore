@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+
+# Media (user uploads) — keep the folder, ignore contents
+media/*
+!media/.gitkeep
+
+# Environment
+.env
